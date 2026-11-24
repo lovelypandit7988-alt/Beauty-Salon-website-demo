@@ -1,0 +1,6 @@
+{
+  "name": "ÉLÉVÉ Beauty Studio",
+  "description": "The Art of Beauty. The Feeling of You. A luxury interactive beauty studio experience with 3D artistry, editorial services, bridal couture, and a live Studio Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

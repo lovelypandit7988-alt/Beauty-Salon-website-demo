@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --studio-ivory: #F7F3ED;
+  --studio-champagne: #D7C1A3;
+  --studio-nude: #E8D9CB;
+  --studio-espresso: #241C19;
+  --studio-gold: #AD8B62;
+  --studio-white: #FFFFFF;
+}
+
+@layer base {
+  html {
+    background-color: var(--studio-ivory);
+    color: var(--studio-espresso);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--studio-ivory);
+    color: var(--studio-espresso);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--studio-gold);
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+.font-sans-ui {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle luxury paper grain texture */
+.editorial-grain {
+  background-image: radial-gradient(rgba(36, 28, 25, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Refined editorial hairline */
+.hairline-champagne {
+  border-color: color-mix(in srgb, var(--studio-champagne) 55%, transparent);
+}
+
+.hairline-espresso {
+  border-color: color-mix(in srgb, var(--studio-espresso) 12%, transparent);
+}
+
+/* Smooth mask reveal animation utility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
